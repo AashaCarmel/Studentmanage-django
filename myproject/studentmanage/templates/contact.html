@@ -1,0 +1,42 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+
+  <link rel="stylesheet" href="{% static 'contact.css' %}">
+</head>
+<body>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/about/">About</a>
+    <a href="/contact/">Contact</a>
+</nav>
+
+<div class="container">
+
+    <h1>Contact Us</h1>
+
+    <form>
+
+        <input type="text" placeholder="Enter Your Name">
+
+        <input type="email" placeholder="Enter Your Email">
+
+        <textarea rows="5" placeholder="Enter Your Message"></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</div>
+
+<footer>
+    <p>© 2026 Student Management System</p>
+</footer>
+
+</body>
+</html>

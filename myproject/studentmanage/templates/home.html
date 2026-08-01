@@ -1,0 +1,35 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+
+   <link rel="stylesheet" href="{% static 'home.css' %}">
+</head>
+<body>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/about/">About</a>
+    <a href="/contact/">Contact</a>
+</nav>
+
+<div class="hero">
+    <h1>Student Management System</h1>
+
+    <p>
+        Welcome to the Student Management System.
+        Manage student details, attendance, marks and reports easily.
+    </p>
+
+    <a href="/about/" class="btn">Learn More</a>
+</div>
+
+<footer>
+    <p>© 2026 Student Management System</p>
+</footer>
+
+</body>
+</html>
